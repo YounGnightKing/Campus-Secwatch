@@ -1,0 +1,36 @@
+{
+  "high_frequency_threshold": 80,
+  "failure_threshold": 20,
+  "scan_unique_paths_threshold": 30,
+  "failed_status_codes": [400, 401, 403, 404, 429, 500, 502, 503],
+  "medium_risk_score": 40,
+  "high_risk_score": 70,
+  "sensitive_paths": [
+    "/admin",
+    "/administrator",
+    "/login",
+    "/wp-login.php",
+    "/wp-admin",
+    "/phpmyadmin",
+    "/.env",
+    "/.git",
+    "/config.php",
+    "/backup",
+    "/db.sql",
+    "/shell.php",
+    "/etc/passwd",
+    "/server-status",
+    "/manager/html"
+  ],
+  "suspicious_user_agents": [
+    "sqlmap",
+    "nikto",
+    "nmap",
+    "masscan",
+    "acunetix",
+    "nessus",
+    "python-requests",
+    "curl/",
+    "wget/"
+  ]
+}
